@@ -1,0 +1,6 @@
+name,type,best_fit,outcome
+Compose Design System Refactor,client_service,Jetpack Compose apps with fragmented UI,Reusable token and component system
+Multilingual UI Hardening,client_service,Apps shipping in multiple languages,Layout-stable multilingual mobile UI
+Mobile Paywall Optimization,client_service,Freemium mobile apps,Shorter clearer more conversion-ready upgrade flow
+AI Utility UX Refactor,client_service,AI writing translation and productivity tools,More guided input-to-result workflow
+Prototype-to-Product Mobile Redesign,client_service,Founder-led apps moving beyond MVP,More product-grade mobile experience

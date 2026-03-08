@@ -1,0 +1,23 @@
+{
+  "modernComponents": [
+    "ModernSectionCard",
+    "ModernGradientButton",
+    "ModernTag",
+    "ModernSplitAction",
+    "ModernSectionReveal"
+  ],
+  "sharedFoundation": [
+    "AppCard",
+    "AppButton",
+    "AppOutlinedButton",
+    "AppTextButton",
+    "AppIconButton",
+    "ClickableListItem",
+    "GradientCard",
+    "LoadingIndicator",
+    "EmptyState",
+    "ModuleHeader",
+    "ModuleActionChip",
+    "InfoBanner"
+  ]
+}

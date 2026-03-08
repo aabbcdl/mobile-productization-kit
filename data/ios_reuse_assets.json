@@ -1,0 +1,16 @@
+{
+  "reusableAssets": [
+    "page responsibilities",
+    "design token tables",
+    "copy and localization rules",
+    "paywall structure",
+    "state taxonomy",
+    "structured input rules"
+  ],
+  "mustRebuild": [
+    "SwiftUI screens",
+    "iOS navigation",
+    "StoreKit integration",
+    "iOS resource structure"
+  ]
+}

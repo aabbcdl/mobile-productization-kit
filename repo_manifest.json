@@ -1,0 +1,15 @@
+{
+  "name": "KopiAI Reuse Modules",
+  "type": "public-showcase-repo",
+  "source": "extracted from KopiAI Android product refactor",
+  "containsCode": false,
+  "containsBusinessLogic": false,
+  "containsFullStrings": false,
+  "containsPromptImplementation": false,
+  "topLevelLayers": [
+    "01_project_internal_modules",
+    "02_client_facing_service_modules",
+    "03_upwork_service_packages",
+    "04_ios_reusable_assets"
+  ]
+}

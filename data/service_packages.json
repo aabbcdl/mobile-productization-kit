@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Compose Design System Refactor",
+    "type": "client_service",
+    "bestFit": "Jetpack Compose apps with fragmented UI",
+    "outcome": "Reusable token and component system"
+  },
+  {
+    "name": "Multilingual UI Hardening",
+    "type": "client_service",
+    "bestFit": "Apps shipping in multiple languages",
+    "outcome": "Layout-stable multilingual mobile UI"
+  },
+  {
+    "name": "Mobile Paywall Optimization",
+    "type": "client_service",
+    "bestFit": "Freemium mobile apps",
+    "outcome": "Shorter, clearer, more conversion-ready upgrade flow"
+  },
+  {
+    "name": "AI Utility UX Refactor",
+    "type": "client_service",
+    "bestFit": "AI writing, translation, and productivity tools",
+    "outcome": "More guided input-to-result workflow"
+  },
+  {
+    "name": "Prototype-to-Product Mobile Redesign",
+    "type": "client_service",
+    "bestFit": "Founder-led apps moving beyond MVP",
+    "outcome": "More product-grade mobile experience"
+  }
+]

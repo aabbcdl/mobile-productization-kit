@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KopiAI Reuse Modules</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="page">
+    <section class="hero">
+      <p class="eyebrow">Public Showcase Repo</p>
+      <h1>KopiAI Reuse Modules</h1>
+      <p class="lede">
+        A documentation-plus-assets repository extracted from a multilingual Jetpack Compose product refactor.
+      </p>
+      <div class="hero-actions">
+        <a href="./README.md" class="button primary">Open README</a>
+        <a href="./docs/github-description.md" class="button secondary">Repo Description</a>
+      </div>
+    </section>
+
+    <section class="grid four-up">
+      <article class="card">
+        <h2>Internal Modules</h2>
+        <p>Design tokens, reusable components, localization-safe UI rules, paywall blocks, and AI input patterns.</p>
+        <a href="./01_project_internal_modules/README.md">View module layer</a>
+      </article>
+      <article class="card">
+        <h2>Client Services</h2>
+        <p>Delivery-ready service packages derived from the refactor work.</p>
+        <a href="./02_client_facing_service_modules/README.md">View service layer</a>
+      </article>
+      <article class="card">
+        <h2>Upwork Packages</h2>
+        <p>Offer-ready service framing, positioning, and proposal snippets.</p>
+        <a href="./03_upwork_service_packages/README.md">View freelance layer</a>
+      </article>
+      <article class="card">
+        <h2>iOS Assets</h2>
+        <p>Cross-platform assets that can be reused when building a SwiftUI version later.</p>
+        <a href="./04_ios_reusable_assets/README.md">View iOS layer</a>
+      </article>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Structured Assets</h2>
+        <p>Not just Markdown. This repo includes machine-readable and reusable asset files.</p>
+      </div>
+      <div class="grid two-up">
+        <div class="list-card">
+          <h3>Data</h3>
+          <ul>
+            <li><a href="./data/tokens.json">tokens.json</a></li>
+            <li><a href="./data/component_inventory.json">component_inventory.json</a></li>
+            <li><a href="./data/service_packages.json">service_packages.json</a></li>
+            <li><a href="./data/ios_reuse_assets.json">ios_reuse_assets.json</a></li>
+          </ul>
+        </div>
+        <div class="list-card">
+          <h3>Exports & Templates</h3>
+          <ul>
+            <li><a href="./exports/tokens.csv">tokens.csv</a></li>
+            <li><a href="./exports/services.csv">services.csv</a></li>
+            <li><a href="./templates/client_proposal_template.md">client_proposal_template.md</a></li>
+            <li><a href="./templates/upwork_project_catalog_template.md">upwork_project_catalog_template.md</a></li>
+            <li><a href="./templates/case_study_template.md">case_study_template.md</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Visual Module Map</h2>
+        <p>A quick at-a-glance view of how the repository is organized.</p>
+      </div>
+      <img src="./assets/module-map.svg" alt="Module map" class="diagram" />
+    </section>
+  </main>
+</body>
+</html>

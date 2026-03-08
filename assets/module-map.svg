@@ -1,0 +1,55 @@
+<svg width="1200" height="680" viewBox="0 0 1200 680" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="680" rx="32" fill="#F7F9FD"/>
+  <rect x="60" y="48" width="1080" height="90" rx="28" fill="url(#paint0_linear)"/>
+  <text x="94" y="92" fill="white" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">KopiAI Reuse Modules</text>
+  <text x="94" y="118" fill="#E9F0FF" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700">Public showcase repo extracted from a multilingual mobile product refactor</text>
+
+  <rect x="60" y="184" width="245" height="176" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="84" y="226" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">01 Internal Modules</text>
+  <text x="84" y="266" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Tokens</text>
+  <text x="84" y="292" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Base components</text>
+  <text x="84" y="318" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Localization-safe rules</text>
+  <text x="84" y="344" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Paywall blocks</text>
+
+  <rect x="335" y="184" width="245" height="176" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="359" y="226" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">02 Client Services</text>
+  <text x="359" y="266" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Design-system refactor</text>
+  <text x="359" y="292" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Multilingual hardening</text>
+  <text x="359" y="318" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Paywall optimization</text>
+  <text x="359" y="344" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">AI utility UX refactor</text>
+
+  <rect x="610" y="184" width="245" height="176" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="634" y="226" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">03 Upwork Packages</text>
+  <text x="634" y="266" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Compose UI refactor</text>
+  <text x="634" y="292" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Multilingual UI optimization</text>
+  <text x="634" y="318" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Upgrade screen CRO</text>
+  <text x="634" y="344" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">AI workflow design</text>
+
+  <rect x="885" y="184" width="255" height="176" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="909" y="226" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">04 iOS Reuse Assets</text>
+  <text x="909" y="266" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Page responsibilities</text>
+  <text x="909" y="292" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Design-token table</text>
+  <text x="909" y="318" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Paywall structure</text>
+  <text x="909" y="344" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Structured input rules</text>
+
+  <rect x="60" y="418" width="520" height="198" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="84" y="460" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Included asset types</text>
+  <text x="84" y="500" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">HTML landing page</text>
+  <text x="84" y="526" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Structured JSON data files</text>
+  <text x="84" y="552" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">CSV exports</text>
+  <text x="84" y="578" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Proposal / case-study templates</text>
+
+  <rect x="620" y="418" width="520" height="198" rx="28" fill="white" stroke="#D8E0F0"/>
+  <text x="644" y="460" fill="#17243A" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700">Deliberately excluded</text>
+  <text x="644" y="500" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Full business source code</text>
+  <text x="644" y="526" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Complete strings resources</text>
+  <text x="644" y="552" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Prompt implementation details</text>
+  <text x="644" y="578" fill="#5D6A82" font-family="Segoe UI, Arial, sans-serif" font-size="16">Cloneable monetization implementation</text>
+
+  <defs>
+    <linearGradient id="paint0_linear" x1="60" y1="48" x2="1140" y2="138" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3678FF"/>
+      <stop offset="1" stop-color="#6D57FF"/>
+    </linearGradient>
+  </defs>
+</svg>
